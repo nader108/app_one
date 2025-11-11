@@ -7,7 +7,7 @@ Long description of the module.
 Can be multi-line and explain features in detail.
 """,
     "category":'Uncategorized',
-    "author": "Nader_Nageh_E9",
+    "author": "Nader_Nageh_E1",
     "depends": ["base"],
     "data": [
         "views/base_menu.xml" ,
